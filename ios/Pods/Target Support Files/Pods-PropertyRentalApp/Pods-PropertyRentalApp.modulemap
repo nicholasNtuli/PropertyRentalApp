@@ -1,0 +1,6 @@
+module Pods_PropertyRentalApp {
+  umbrella header "Pods-PropertyRentalApp-umbrella.h"
+
+  export *
+  module * { export * }
+}

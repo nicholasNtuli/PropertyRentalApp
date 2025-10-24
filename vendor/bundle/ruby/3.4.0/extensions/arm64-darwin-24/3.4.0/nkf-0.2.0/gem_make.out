@@ -1,0 +1,18 @@
+current directory: /Users/sihle.ntuli@glucode.com/PropertyRentalApp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+/Users/sihle.ntuli@glucode.com/.local/share/mise/installs/ruby/3.4.5/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/sihle.ntuli@glucode.com/PropertyRentalApp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251022-50239-cveew5 sitelibdir\=./.gem.20251022-50239-cveew5 clean
+
+current directory: /Users/sihle.ntuli@glucode.com/PropertyRentalApp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251022-50239-cveew5 sitelibdir\=./.gem.20251022-50239-cveew5
+compiling nkf.c
+linking shared-object nkf.bundle
+
+current directory: /Users/sihle.ntuli@glucode.com/PropertyRentalApp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251022-50239-cveew5 sitelibdir\=./.gem.20251022-50239-cveew5 install
+/usr/bin/install -c -m 0755 nkf.bundle ./.gem.20251022-50239-cveew5
+
+current directory: /Users/sihle.ntuli@glucode.com/PropertyRentalApp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251022-50239-cveew5 sitelibdir\=./.gem.20251022-50239-cveew5 clean
